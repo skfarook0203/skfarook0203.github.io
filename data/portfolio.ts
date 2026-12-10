@@ -61,10 +61,6 @@ export interface CertificationItem {
   verificationUrl: string;
 }
 
-/**
- * Optional: Paste your exported Spline (.splinecode) URL here when ready
- * to override or layer with the built-in WebGL Digital Intelligence Core.
- */
 export const SPLINE_SCENE_URL = "";
 
 export const PROFILE = {
@@ -75,7 +71,7 @@ export const PROFILE = {
   heroDescription:
     "I build practical software applications and AI-powered solutions, exploring the intersection of intelligent systems, product development, and technology.",
   summary:
-    "Second-year B.Tech student specializing in Computer Science and Engineering (Artificial Intelligence and Machine Learning). Interested in developing practical software and AI-powered applications, with hands-on project experience in Android development, AI-assisted product prototyping, Python applications, and web technologies. Together with my hackathon team, we built and presented SmartRank AI at HackPradesh 2026 and a college Innovation Summit.",
+    "I am a second-year B.Tech student specializing in Computer Science and Engineering (Artificial Intelligence and Machine Learning). I enjoy designing and building practical software, intelligent applications, and clean user experiences—exploring AI engineering, Android development, full-stack web technologies, and Google Cloud.",
   location: "Chilakaluripet, Palnadu, Andhra Pradesh, India",
   educationShort: "B.Tech – CSE (AI & ML)",
   expectedGraduation: "2029",
