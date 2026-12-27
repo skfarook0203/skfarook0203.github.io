@@ -326,11 +326,41 @@ export const CERTIFICATION_PROVIDERS = [
   "Be10x",
   "IICT Skill House",
   "ANDRO AI",
+  "Karma Enterprises",
 ] as const;
 
 export const CERTIFICATIONS: CertificationItem[] = [
   {
     id: 1,
+    title: "Rack It Up (Top 10)",
+    issuer: "Karma Enterprises",
+    issueDate: "Dec 2026",
+    category: "Databases, Workshops & Competitions",
+    credentialId: "RIU2601124N22Z3",
+    verificationUrl:
+      "https://rackitup.karmaenterprises.tech/certificate/RIU2601124N22Z3",
+  },
+  {
+    id: 2,
+    title: "Rack It Up (Top 5)",
+    issuer: "Karma Enterprises",
+    issueDate: "Dec 2026",
+    category: "Databases, Workshops & Competitions",
+    credentialId: "RIU260176WRXFG3",
+    verificationUrl:
+      "https://rackitup.karmaenterprises.tech/certificate/RIU260176WRXFG3",
+  },
+  {
+    id: 3,
+    title: "Google for Education Certifications",
+    issuer: "Google",
+    issueDate: "Dec 2026",
+    category: "Databases, Workshops & Competitions",
+    verificationUrl:
+      "https://www.linkedin.com/in/skfarook0203/overlay/Certifications/678183055/treasury/?profileId=ACoAAFvD_7kBsWWaqN0DRQL-aompyqzr1PjsTv0",
+  },
+  {
+    id: 4,
     title: "Certificate of Participation in Quiz of ChatGPT AI QuizOff",
     issuer: "Unstop",
     issueDate: "Nov 2026",
@@ -340,7 +370,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://unstop.com/certificate-preview/bca97c78-523a-4b53-ad83-9ae12f765e55",
   },
   {
-    id: 2,
+    id: 5,
     title: "Certificate of Participation in ChatGPT AI QuizOff",
     issuer: "Unstop",
     issueDate: "Nov 2026",
@@ -350,7 +380,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://unstop.com/certificate-preview/2c1fa9a7-775e-4210-982d-9bcef850fabf",
   },
   {
-    id: 3,
+    id: 6,
     title: "From Relational Model (SQL) to MongoDBs Document Model",
     issuer: "MongoDB",
     issueDate: "Nov 2026",
@@ -359,7 +389,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.credly.com/badges/034d2831-04e8-4762-aa05-b65323465ea2/linked_in_profile",
   },
   {
-    id: 4,
+    id: 7,
     title: "Store, Process, and Manage Data on Google Cloud - Console",
     issuer: "Google",
     issueDate: "Nov 2026",
@@ -369,7 +399,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29527384?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 5,
+    id: 8,
     title: "Explore Generative AI in Agent Platform",
     issuer: "Google",
     issueDate: "Nov 2026",
@@ -379,7 +409,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29526842?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 6,
+    id: 9,
     title: "Develop AI-Powered Prototypes in Google AI Studio",
     issuer: "Google",
     issueDate: "Nov 2026",
@@ -389,7 +419,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29512042?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 7,
+    id: 10,
     title: "Configure Service Accounts and IAM Roles for Google Cloud",
     issuer: "Google",
     issueDate: "Nov 2026",
@@ -399,7 +429,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29484108?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 8,
+    id: 11,
     title: "Using the Google Cloud Speech API",
     issuer: "Google",
     issueDate: "Nov 2026",
@@ -409,7 +439,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29483675?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 9,
+    id: 12,
     title: "Implement Speech and Language Solutions with Pre-trained APIs",
     issuer: "Google",
     issueDate: "Nov 2026",
@@ -419,7 +449,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29479968?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 10,
+    id: 13,
     title: "Create Your First Gemini Enterprise Application",
     issuer: "Google",
     issueDate: "Nov 2026",
@@ -429,7 +459,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29479360?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 11,
+    id: 14,
     title: "The Basics of Google Cloud Compute",
     issuer: "Google",
     issueDate: "Oct 2026",
@@ -439,7 +469,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29229983?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 12,
+    id: 15,
     title: "Orchestrate Multi-agent Workflows with Gemini Enterprise",
     issuer: "Google",
     issueDate: "Oct 2026",
@@ -449,7 +479,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/29229602?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 13,
+    id: 16,
     title: "Implement Event-Driven Messaging and Automation Workflows",
     issuer: "Google",
     issueDate: "Oct 2026",
@@ -459,7 +489,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/28891199?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 14,
+    id: 17,
     title: "Build a Website on Google Cloud",
     issuer: "Google",
     issueDate: "Oct 2026",
@@ -469,7 +499,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/28857893?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 15,
+    id: 18,
     title: "ANDRO AI",
     issuer: "Ryvoc Ideas Pvt Ltd",
     issueDate: "Sep 2026",
@@ -479,7 +509,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://admin.androai.io/certificates/6aa6222b70d9bfbd7f1b75ac?token=mpH9YCk_ft2Ny6vXidMFp2QH6At9l2gt4a1nccf1pi4",
   },
   {
-    id: 16,
+    id: 19,
     title: "Microsoft Applied Skills: Generate reports with AI research agents",
     issuer: "Microsoft",
     issueDate: "Aug 2026",
@@ -489,7 +519,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://learn.microsoft.com/api/credentials/share/en-us/ShaikFarook-5686/D49A7C3CD3FC4290?sharingId=27D206DF108CA836",
   },
   {
-    id: 17,
+    id: 20,
     title: "IICT Skill House Program on Foundation Course on AI Readiness",
     issuer: "IICT Skill House",
     issueDate: "Aug 2026",
@@ -499,7 +529,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://drive.google.com/file/d/1gsSMeI95qXq7RbkIUv3n_5P3GxiTZcV_/view?usp=drive_link",
   },
   {
-    id: 18,
+    id: 21,
     title: "Be10x AI Tools Workshop",
     issuer: "Be10x",
     issueDate: "Aug 2026",
@@ -508,7 +538,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd09971612846",
   },
   {
-    id: 19,
+    id: 22,
     title: "Gen AI Agents: Transform Your Organization",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -518,7 +548,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/26124766?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 20,
+    id: 23,
     title: "Gen AI Apps: Transform Your Work",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -528,7 +558,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/26124686?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 21,
+    id: 24,
     title: "Gen AI: Navigate the Landscape",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -538,7 +568,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/26020703?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 22,
+    id: 25,
     title: "Gen AI: Unlock Foundational Concepts",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -548,7 +578,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/26020549?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 23,
+    id: 26,
     title: "Gen AI: Beyond the Chatbot",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -558,7 +588,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/25998610?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 24,
+    id: 27,
     title: "Responsible AI: Applying AI Principles with Google Cloud",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -568,7 +598,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/25998147?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 25,
+    id: 28,
     title: "Introduction to Responsible AI",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -578,7 +608,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/25988517?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 26,
+    id: 29,
     title: "Introduction to Large Language Models",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -588,7 +618,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/25988339?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 27,
+    id: 30,
     title: "Introduction to Generative AI",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -598,7 +628,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.skills.google/public_profiles/1665b9cb-e6d4-4e04-af97-d0051c27cfcb/badges/25949414?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
   },
   {
-    id: 28,
+    id: 31,
     title: "Prompt Design in Vertex AI Skill Badge",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -607,7 +637,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.credly.com/badges/b821fce1-3e42-493b-af1e-5d5338fb5d60/linked_in_profile",
   },
   {
-    id: 29,
+    id: 32,
     title: "Google AI Essentials V1",
     issuer: "Coursera",
     issueDate: "Jul 2026",
@@ -616,7 +646,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.credly.com/badges/73a6d17c-347c-4680-b223-819b8cf9aa85/linked_in_profile",
   },
   {
-    id: 30,
+    id: 33,
     title: "Google Prompting Essentials Specialization",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -626,7 +656,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/specialization/27TGG2B41JKE",
   },
   {
-    id: 31,
+    id: 34,
     title: "Use AI as a Creative or Expert Partner",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -636,7 +666,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/records/WPTQ8CY3GMBC",
   },
   {
-    id: 32,
+    id: 35,
     title: "Google AI Essentials Specialization",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -646,7 +676,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/specialization/U2X09PQU9YEX",
   },
   {
-    id: 33,
+    id: 36,
     title: "Stay Ahead of the AI Curve",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -656,7 +686,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/records/RU4NORJYNJTP",
   },
   {
-    id: 34,
+    id: 37,
     title: "Speed Up Data Analysis and Presentation Building",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -666,7 +696,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/records/R8XJ21F95S7R",
   },
   {
-    id: 35,
+    id: 38,
     title: "Design Prompts for Everyday Work Tasks",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -676,7 +706,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/records/W9VA7AURBW1Y",
   },
   {
-    id: 36,
+    id: 39,
     title: "Start Writing Prompts like a Pro",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -686,7 +716,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/records/BXS7GOX7H0QI",
   },
   {
-    id: 37,
+    id: 40,
     title: "Use AI Responsibly",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -696,7 +726,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/records/GB547LN5IULG",
   },
   {
-    id: 38,
+    id: 41,
     title: "Discover the Art of Prompting",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -706,7 +736,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/records/HZHVIPSLXDI9",
   },
   {
-    id: 39,
+    id: 42,
     title: "Maximize Productivity With AI Tools",
     issuer: "Google",
     issueDate: "Jul 2026",
@@ -716,7 +746,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "https://www.coursera.org/account/accomplishments/records/52Z5162CS2MB",
   },
   {
-    id: 40,
+    id: 43,
     title: "Introduction to AI",
     issuer: "Google",
     issueDate: "Jul 2026",
