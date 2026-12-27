@@ -208,23 +208,6 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     repoUrl: "https://github.com/skfarook0203/TokenGuard-AI",
     repoVisibility: "Private",
   },
-  {
-    id: "docverify",
-    title: "DocVerify",
-    subtitle: "AI-Assisted Media Authenticity Analysis",
-    roleBadge: "Website Prototype · Built Using Base44",
-    featured: false,
-    description:
-      "Created a prototype concept for analyzing submitted image, audio, and video files and presenting findings in a downloadable report.",
-    highlights: [
-      "Planned media submission, analysis presentation, and report generation workflow.",
-      "Developed the website prototype using Base44.",
-      "Focused on organizing and presenting media-analysis output through a clear user workflow.",
-    ],
-    impact:
-      "Demonstrates a workflow for reviewing and sharing media-analysis results. Accuracy and performance have not been independently validated.",
-    techStack: ["Base44", "Media Analysis Workflow", "Report Generation"],
-  },
 ];
 
 export const PYTHON_MINI_PROJECTS: MiniProject[] = [
@@ -298,6 +281,14 @@ export const EDUCATION_TIMELINE: EducationItem[] = [
 ];
 
 export const ACHIEVEMENTS: AchievementItem[] = [
+  {
+    id: "rack-it-up-2026",
+    title: "Rack It Up 2026",
+    role: "Top 5 Finalist & Best Build with OxCode Track Winner",
+    description:
+      "Competed in the 48-hour online hackathon by Rack'Em / Karma Enterprises and built OfferShield AI—a multi-agent web app for verifying internship and job offers. Secured a Top 5 finish (advancing through Top 10) and won the Best Build with OxCode sponsor track.",
+    tag: "Hackathon Winner",
+  },
   {
     id: "hackpradesh-2026",
     title: "HackPradesh 2026",

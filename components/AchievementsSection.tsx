@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "motion/react";
-import { Presentation, Users } from "lucide-react";
+import { Presentation, Trophy, Users } from "lucide-react";
 import { ACHIEVEMENTS } from "@/data/portfolio";
 
 export default function AchievementsSection() {
@@ -25,7 +25,7 @@ export default function AchievementsSection() {
           </h2>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {ACHIEVEMENTS.map((item, idx) => (
             <motion.div
               key={item.id}
@@ -44,7 +44,9 @@ export default function AchievementsSection() {
                     {item.tag}
                   </span>
                   <div className="p-2 rounded-lg bg-[#36BFFA]/10 text-[#00E5FF]">
-                    {idx === 0 ? (
+                    {item.id === "rack-it-up-2026" ? (
+                      <Trophy className="w-4 h-4" />
+                    ) : item.id === "hackpradesh-2026" ? (
                       <Users className="w-4 h-4" />
                     ) : (
                       <Presentation className="w-4 h-4" />
